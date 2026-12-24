@@ -22,4 +22,4 @@ This repository collects personal research papers in geometric function theory. 
 
 ## Note
 
-These manuscripts are private preprints for academic reference only. Please do not redistribute them without permission.
+These manuscripts are unpublished preprints  for academic reference only. Please do not redistribute them without permission.
