@@ -83,20 +83,22 @@ We answer both questions negatively in **every infinite-dimensional real Banach 
 我们在每个无限维实 Banach 空间中都构造了反例。两个有界域的闭包之间存在满足上述条件的同胚，将一致域映成内直径无限的非自然域。换言之，像域虽然有界，连接某些点对所需的路径长度却可以任意大。我们进一步证明，这两类域中任意一类的保持性都刻画了空间的有限维性。即使在有限维情形，固定原域的一致性常数和线性控制函数后，像域一致性常数的最优上界也随维数呈指数增长。
 
 </details>
-## 6. [A Pointwise Gradient Identity for Torsion Functions on Groups of Heisenberg Type](h-type-torsion/gradient-identity.pdf)
+<h2>6. <a href="./h-type-torsion/gradient-identity.pdf">A Pointwise Gradient Identity for Torsion Functions on Groups of Heisenberg Type</a></h2>
 
 Garofalo and Vassilev proved that, under a prescribed boundary condition on the horizontal gradient, the torsion function satisfies an integral identity. In **Problem 2**, they asked whether the two quantities whose integrals agree must also coincide at every point inside the domain.
 
-We give a **negative answer** for every $p<2$ sufficiently close to $2$. In certain complex and quaternionic Heisenberg groups, we construct smooth bounded domains whose torsion functions satisfy the prescribed boundary condition. The difference between the two sides of the proposed identity changes sign inside the domain, even though its integral is zero. We also classify all bounded domains satisfying $\Omega=\operatorname{int}\overline{\Omega}$ on which the pointwise identity holds. For $p\ne 2$, these are precisely the gauge balls centered on the vertical axis. For $p=2$, all additional examples arise from orthogonal decompositions of the horizontal layer into two invariant subspaces of equal dimension.
+We give a **negative answer** for every $p<2$ sufficiently close to $2$. In certain complex and quaternionic Heisenberg groups, we construct smooth bounded domains whose torsion functions satisfy the prescribed boundary condition. The difference between the two sides of the proposed identity changes sign inside the domain, even though its integral is zero. We also classify all bounded domains satisfying $\Omega=(\overline{\Omega})^\circ$ on which the pointwise identity holds. For $p\ne 2$, these are precisely the gauge balls centered on the vertical axis. For $p=2$, all additional examples arise from orthogonal decompositions of the horizontal layer into two invariant subspaces of equal dimension.
 
 <details>
 <summary>中文简介</summary>
 
 Garofalo 和 Vassilev 证明，在给定的水平梯度边界条件下，扭转函数满足一个积分恒等式。他们在问题 2 中进一步问，既然两个量在整个域上的积分相等，它们在域内每一点的取值是否也相等？
 
-当 $p<2$ 且充分接近 $2$ 时，我们给出了否定回答。我们在某些复 Heisenberg 群和四元数 Heisenberg 群中构造了光滑有界域，其扭转函数满足给定的边界条件。然而，所提出的恒等式两端之差在域内既取正值，也取负值，积分却恰好为零。我们进一步对满足 $\Omega=\operatorname{int}\overline{\Omega}$ 且逐点恒等式成立的有界域作了完整分类。当 $p\ne 2$ 时，这些域恰好是以竖直轴上的点为中心的规范球。当 $p=2$ 时，其余所有例子均可由水平层的两个等维不变子空间的正交分解得到。
+当 $p<2$ 且充分接近 $2$ 时，我们给出了否定回答。我们在某些复 Heisenberg 群和四元数 Heisenberg 群中构造了光滑有界域，其扭转函数满足给定的边界条件。然而，所提出的恒等式两端之差在域内既取正值，也取负值，积分却恰好为零。我们进一步对满足 $\Omega=(\overline{\Omega})^\circ$ 且逐点恒等式成立的有界域作了完整分类。当 $p\ne 2$ 时，这些域恰好是以竖直轴上的点为中心的规范球。当 $p=2$ 时，其余所有例子均可由水平层的两个等维不变子空间的正交分解得到。
 
 </details>
+
+---
 ---
 
 These preprints are provided in PDF format for academic reference. Please do not redistribute the manuscripts without the authors’ permission.
